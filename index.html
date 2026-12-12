@@ -1,0 +1,2496 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELLE ATTAR — Scent of Heritage, Crafted for Today</title>
+  <meta name="description" content="Aurelle Attar is a luxury handmade perfume house crafting pure, alcohol-free botanical attars. Scent of Heritage, Crafted for Today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style data-stitch-original-href="09f89dfaaaa3fd12===style.css">/* ==========================================================================
+   AURELLE ATTAR — Design System & Editorial Stylesheet
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --color-charcoal: #0E0E0E;
+  --color-charcoal-elevated: #161616;
+  --color-ivory: #F7F3EC;
+  --color-sand: #E8DFD0;
+  --color-gold: #C6A15B;
+  --color-gold-hover: #B58E47;
+  --color-gold-border: rgba(198, 161, 91, 0.35);
+  --color-gold-subtle: rgba(198, 161, 91, 0.12);
+
+  /* Text Tokens */
+  --text-on-dark: #F7F3EC;
+  --text-on-dark-muted: rgba(247, 243, 236, 0.72);
+  --text-on-light: #0E0E0E;
+  --text-on-light-muted: rgba(14, 14, 14, 0.68);
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* 8px Spacing Grid */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --space-16: 128px;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --shadow-subtle: 0 12px 32px rgba(14, 14, 14, 0.08);
+  --shadow-dark: 0 16px 40px rgba(0, 0, 0, 0.35);
+
+  /* Transitions */
+  --transition-base: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --container-max: 1240px;
+  --nav-height: 80px;
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-charcoal);
+  color: var(--text-on-dark);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 var(--space-6);
+  }
+}
+
+/* Typography Helpers */
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  display: inline-block;
+  margin-bottom: var(--space-2);
+}
+
+.section-title {
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  margin-bottom: var(--space-2);
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  max-width: 540px;
+  line-height: 1.7;
+}
+
+/* Section Polarity Themes */
+.section-dark {
+  background-color: var(--color-charcoal);
+  color: var(--text-on-dark);
+}
+
+.section-dark .section-subtitle {
+  color: var(--text-on-dark-muted);
+}
+
+.section-ivory {
+  background-color: var(--color-ivory);
+  color: var(--text-on-light);
+}
+
+.section-ivory .section-subtitle {
+  color: var(--text-on-light-muted);
+}
+
+.section-sand {
+  background-color: var(--color-sand);
+  color: var(--text-on-light);
+}
+
+.section-sand .section-subtitle {
+  color: var(--text-on-light-muted);
+}
+
+.section-pad {
+  padding: var(--space-12) 0;
+}
+
+@media (min-width: 992px) {
+  .section-pad {
+    padding: var(--space-16) 0;
+  }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: 14px 32px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.btn-gold {
+  background-color: var(--color-gold);
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-gold);
+}
+
+.btn-gold:hover {
+  background-color: var(--color-gold-hover);
+  border-color: var(--color-gold-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(198, 161, 91, 0.25);
+}
+
+.btn-outline-gold {
+  background-color: transparent;
+  color: var(--text-on-dark);
+  border: 1px solid var(--color-gold);
+}
+
+.btn-outline-gold:hover {
+  background-color: var(--color-gold);
+  color: var(--color-charcoal);
+  transform: translateY(-2px);
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-gold);
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  border-color: var(--color-charcoal);
+}
+
+/* ==========================================================================
+   1. Sticky Transparent-to-Solid Navbar
+   ========================================================================== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--nav-height);
+  z-index: 1000;
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background-color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.navbar.scrolled {
+  background-color: rgba(14, 14, 14, 0.96);
+  border-bottom: 1px solid var(--color-gold-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.navbar-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--color-ivory);
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1;
+}
+
+.brand-sub {
+  font-size: 0.625rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-top: 4px;
+}
+
+.nav-links {
+  display: none;
+  list-style: none;
+  gap: var(--space-4);
+}
+
+@media (min-width: 992px) {
+  .nav-links {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.nav-links a {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-ivory);
+  position: relative;
+  padding: 4px 0;
+  transition: color var(--transition-base);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-gold);
+  transition: width var(--transition-base);
+}
+
+.nav-links a:hover {
+  color: var(--color-gold);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.cart-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold-border);
+  color: var(--color-ivory);
+  transition: border-color var(--transition-base), color var(--transition-base), background-color var(--transition-base);
+}
+
+.cart-btn:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+  background-color: var(--color-gold-subtle);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background-color: var(--color-gold);
+  color: var(--color-charcoal);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+  transition: transform 0.25s ease;
+}
+
+.cart-badge.bump {
+  transform: scale(1.25);
+}
+
+.mobile-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-ivory);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 992px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+}
+
+/* Mobile Drawer */
+.mobile-nav-drawer {
+  position: fixed;
+  top: var(--nav-height);
+  left: 0;
+  width: 100%;
+  background-color: var(--color-charcoal);
+  border-bottom: 1px solid var(--color-gold-border);
+  padding: var(--space-4) var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transform: translateY(-120%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform var(--transition-base), opacity var(--transition-base);
+  z-index: 999;
+}
+
+.mobile-nav-drawer.open {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav-drawer a {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-ivory);
+  padding-bottom: var(--space-1);
+  border-bottom: 1px solid rgba(198, 161, 91, 0.16);
+}
+
+/* ==========================================================================
+   2. Hero Section
+   ========================================================================== */
+.hero {
+  position: relative;
+  min-height: 1024px;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-charcoal);
+  overflow: hidden;
+  padding-top: var(--nav-height);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.72;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(14, 14, 14, 0.92) 0%,
+    rgba(14, 14, 14, 0.68) 48%,
+    rgba(14, 14, 14, 0.35) 100%
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  padding: var(--space-8) 0;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 6.5vw, 5.25rem);
+  font-weight: 400;
+  color: var(--color-ivory);
+  line-height: 1.04;
+  margin-bottom: var(--space-3);
+}
+
+.hero-subtext {
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  color: var(--text-on-dark-muted);
+  max-width: 480px;
+  margin-bottom: var(--space-6);
+  line-height: 1.75;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.hero-scroll-hint {
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: 0.6875rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  opacity: 0.85;
+}
+
+.hero-scroll-line {
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(to bottom, var(--color-gold), transparent);
+}
+
+/* ==========================================================================
+   3. Featured Collection (6 Product Cards)
+   ========================================================================== */
+.section-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .section-header-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .collection-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+.product-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-subtle);
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-gold);
+  box-shadow: 0 20px 44px rgba(14, 14, 14, 0.12);
+}
+
+.product-media {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--color-charcoal);
+}
+
+.product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-media img {
+  transform: scale(1.06);
+}
+
+.product-body {
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: var(--space-1);
+}
+
+.product-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.product-name {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+
+.product-price {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-charcoal);
+  font-variant-numeric: tabular-nums;
+}
+
+.product-notes {
+  font-size: 0.875rem;
+  color: var(--text-on-light-muted);
+  letter-spacing: 0.03em;
+  margin-bottom: var(--space-2);
+}
+
+.product-body .btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 12px 20px;
+}
+
+/* ==========================================================================
+   4. Signature Scent Spotlight (Split Layout + Notes Pyramid)
+   ========================================================================== */
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .spotlight-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-8);
+  }
+}
+
+.spotlight-image-wrap {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-gold-border);
+  box-shadow: var(--shadow-subtle);
+}
+
+.spotlight-image-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.spotlight-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.spotlight-desc {
+  color: var(--text-on-light-muted);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.notes-pyramid {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-gold-border);
+  margin: var(--space-2) 0;
+}
+
+.note-tier {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: var(--space-2);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-gold-border);
+  align-items: baseline;
+}
+
+.note-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+}
+
+.note-value {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--color-charcoal);
+}
+
+/* ==========================================================================
+   5. Our Craft (3-Step Process: Harvest, Distill, Age)
+   ========================================================================== */
+.center-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto var(--space-8);
+}
+
+.center-header .section-subtitle {
+  margin: 0 auto;
+}
+
+.craft-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .craft-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.craft-card {
+  background-color: var(--color-charcoal-elevated);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.craft-card:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+}
+
+.craft-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  margin-bottom: var(--space-1);
+}
+
+.craft-step-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.craft-title {
+  font-size: 1.75rem;
+  color: var(--color-ivory);
+}
+
+.craft-desc {
+  font-size: 0.9375rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   6. Why Aurelle (4 Feature Pillars)
+   ========================================================================== */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .pillars-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.pillar-card {
+  padding: var(--space-4);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-md);
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  text-align: center;
+  align-items: center;
+}
+
+.pillar-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+}
+
+.pillar-title {
+  font-size: 1.375rem;
+  color: var(--color-charcoal);
+}
+
+.pillar-desc {
+  font-size: 0.875rem;
+  color: var(--text-on-light-muted);
+  line-height: 1.65;
+}
+
+/* ==========================================================================
+   7. Customer Reviews Carousel
+   ========================================================================== */
+.reviews-shell {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.review-card {
+  background-color: var(--color-ivory);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6) var(--space-4);
+  box-shadow: var(--shadow-subtle);
+}
+
+@media (min-width: 768px) {
+  .review-card {
+    padding: var(--space-8) var(--space-8);
+  }
+}
+
+.review-stars {
+  display: inline-flex;
+  gap: 6px;
+  color: var(--color-gold);
+  margin-bottom: var(--space-3);
+}
+
+.review-quote {
+  font-family: var(--font-heading);
+  font-size: clamp(1.375rem, 2.5vw, 1.875rem);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--color-charcoal);
+  margin-bottom: var(--space-4);
+}
+
+.review-author {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+}
+
+.review-country {
+  font-size: 0.8125rem;
+  color: var(--text-on-light-muted);
+  margin-top: 4px;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.carousel-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-charcoal);
+  transition: background-color var(--transition-base), border-color var(--transition-base), color var(--transition-base);
+}
+
+.carousel-arrow:hover {
+  background-color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 10px;
+}
+
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: rgba(14, 14, 14, 0.22);
+  transition: width var(--transition-base), background-color var(--transition-base);
+}
+
+.carousel-dot.active {
+  width: 24px;
+  background-color: var(--color-gold);
+}
+
+/* ==========================================================================
+   8. Gift Sets Banner
+   ========================================================================== */
+.gift-banner {
+  position: relative;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-charcoal);
+  overflow: hidden;
+}
+
+.gift-banner-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.gift-banner-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+
+.gift-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(14, 14, 14, 0.94) 0%,
+    rgba(14, 14, 14, 0.72) 55%,
+    rgba(14, 14, 14, 0.45) 100%
+  );
+  z-index: 1;
+}
+
+.gift-banner-content {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+  padding: var(--space-8) 0;
+}
+
+.gift-offer-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-3);
+}
+
+/* ==========================================================================
+   9. Newsletter Signup
+   ========================================================================== */
+.newsletter-box {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .newsletter-form {
+    flex-direction: row;
+  }
+}
+
+.newsletter-input {
+  flex: 1;
+  height: 50px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-sm);
+  background-color: #FFFFFF;
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+}
+
+.newsletter-input::placeholder {
+  color: var(--text-on-light-muted);
+}
+
+.newsletter-feedback {
+  margin-top: var(--space-2);
+  font-size: 0.875rem;
+  color: var(--color-charcoal);
+  min-height: 24px;
+}
+
+/* ==========================================================================
+   10. Footer
+   ========================================================================== */
+.footer {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  border-top: 1px solid var(--color-gold-border);
+  padding: var(--space-8) 0 var(--space-4);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid rgba(198, 161, 91, 0.18);
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+.footer-tagline {
+  color: var(--text-on-dark-muted);
+  font-size: 0.9375rem;
+  margin-top: var(--space-2);
+  max-width: 320px;
+}
+
+.footer-heading {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-2);
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  font-size: 0.875rem;
+  color: var(--text-on-dark-muted);
+  transition: color var(--transition-base);
+}
+
+.footer-links a:hover {
+  color: var(--color-gold);
+}
+
+.social-row {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ivory);
+  transition: border-color var(--transition-base), color var(--transition-base);
+}
+
+.social-link:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+}
+
+.footer-bottom {
+  padding-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+  }
+}
+
+.copyright {
+  font-size: 0.8125rem;
+  color: var(--text-on-dark-muted);
+}
+
+.payment-icons {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.payment-badge {
+  padding: 4px 10px;
+  border: 1px solid rgba(198, 161, 91, 0.25);
+  border-radius: var(--radius-sm);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: var(--text-on-dark-muted);
+}
+
+/* ==========================================================================
+   Cart Drawer (UI-only) & Toast
+   ========================================================================== */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(14, 14, 14, 0.65);
+  z-index: 1100;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-base);
+}
+
+.cart-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  border-left: 1px solid var(--color-gold-border);
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform var(--transition-base);
+}
+
+.cart-drawer.open {
+  transform: translateX(0);
+}
+
+.cart-drawer-header {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-drawer-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+}
+
+.cart-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cart-empty {
+  text-align: center;
+  color: var(--text-on-light-muted);
+  padding: var(--space-6) 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid rgba(198, 161, 91, 0.22);
+  gap: var(--space-2);
+}
+
+.cart-item-name {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.cart-item-meta {
+  font-size: 0.8125rem;
+  color: var(--text-on-light-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.cart-drawer-footer {
+  padding: var(--space-3);
+  border-top: 1px solid var(--color-gold-border);
+  background-color: var(--color-sand);
+}
+
+.cart-subtotal-row {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.toast {
+  position: fixed;
+  bottom: 96px;
+  right: var(--space-3);
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  padding: 12px 20px;
+  font-size: 0.875rem;
+  box-shadow: var(--shadow-dark);
+  z-index: 1600;
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Floating WhatsApp Button (always visible, fixed on the side)
+   ========================================================================== */
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #25D366;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  z-index: 900;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.wa-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.45);
+}
+
+.wa-float::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid #25D366;
+  animation: wa-pulse 2.4s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes wa-pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wa-float::before { animation: none; }
+}
+
+/* ==========================================================================
+   Order Form Modal
+   ========================================================================== */
+body.modal-open {
+  overflow: hidden;
+}
+
+.order-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(14, 14, 14, 0.75);
+  z-index: 1400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-base);
+}
+
+.order-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.order-modal {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-dark);
+  padding: var(--space-4) var(--space-3);
+  transform: translateY(16px);
+  transition: transform var(--transition-base);
+}
+
+@media (min-width: 640px) {
+  .order-modal {
+    padding: var(--space-6);
+  }
+}
+
+.order-overlay.open .order-modal {
+  transform: translateY(0);
+}
+
+.order-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-charcoal);
+}
+
+.order-close-btn:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.order-title {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  padding-right: 48px;
+}
+
+.order-intro {
+  font-size: 0.9375rem;
+  color: var(--text-on-light-muted);
+  margin-bottom: var(--space-3);
+}
+
+.order-summary {
+  background-color: var(--color-sand);
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2);
+  margin-bottom: var(--space-3);
+  font-size: 0.875rem;
+}
+
+.order-summary-item {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 4px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.order-summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+  padding-top: var(--space-1);
+  border-top: 1px solid var(--color-gold-border);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.order-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .order-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+}
+
+.field label .req {
+  color: #A33A2B;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-gold-border);
+  border-radius: var(--radius-sm);
+  background-color: #FFFFFF;
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--text-on-light-muted);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 1px;
+  border-color: var(--color-gold);
+}
+
+.field-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.field-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-gold);
+}
+
+.field-check label {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.order-actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+}
+
+@media (min-width: 640px) {
+  .order-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+}
+
+.btn-whatsapp {
+  background-color: #25D366;
+  color: #0E0E0E;
+  border: 1px solid #25D366;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1EBE5A;
+  border-color: #1EBE5A;
+  transform: translateY(-2px);
+}
+
+.order-note {
+  margin-top: var(--space-2);
+  font-size: 0.8125rem;
+  color: var(--text-on-light-muted);
+}
+
+/* ==========================================================================
+   Scroll Reveal Animations
+   ========================================================================== */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.reveal.will-animate {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.reveal.will-animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.will-animate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+</style>
+</head>
+<body>
+  <!-- Sticky Transparent-to-Solid Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="brand-logo" aria-label="Aurelle Attar Home">
+        <span class="brand-name">AURELLE ATTAR</span>
+        <span class="brand-sub">Maison de Parfum</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#signature">Signature</a></li>
+          <li><a href="#craft">Our Craft</a></li>
+          <li><a href="#why-aurelle">Why Aurelle</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#gift-sets">Gift Sets</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z"></path>
+            <path d="M9 7a3 3 0 0 1 6 0"></path>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
+    <a href="#collection">Collection</a>
+    <a href="#signature">Signature</a>
+    <a href="#craft">Our Craft</a>
+    <a href="#why-aurelle">Why Aurelle</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#gift-sets">Gift Sets</a>
+  </nav>
+
+  <main>
+    <!-- 1. Hero Section (Dark) -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWZrj01Fec7PHt4cPnAAynztcoa0kPDFttUT1bhwgkgV1cc7xuKlDPimcEzyLtD8oP6wzNwRtcEP4L0_suluys5U3v38XXVIqZJAKNADRGP7rxhufF1DbHcC4nsvD4SQrK25f_DqmvaK1L3PNcgsZZlEypRgY3FMXi6DeisoxrxX0bz2DVkeZAMsO6CouFuzRtBBYnBZ_-0328-9aViDOQw2rDBuod4dHtB9zzmPe4TEo9wgN5" alt="Glowing amber glass Aurelle Attar perfume bottle on dark stone" data-stitch-original-src="b67f67eaf3b2f474===images/hero_bottle.jpg">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Aurelle Attar — Est. Artisanal House</span>
+          <h1 class="hero-title">Scent of Heritage</h1>
+          <p class="hero-subtext">
+            Crafted for Today. Pure, alcohol-free botanical attars distilled in small batches from aged agarwood, wild Damascus rose, and golden resin.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-gold">Shop Collection</a>
+            <a href="#craft" class="btn btn-outline-gold">Our Story</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- 2. Featured Collection (Light Ivory) -->
+    <section class="section-ivory section-pad" id="collection">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="eyebrow">The Artisanal Edit</span>
+            <h2 class="section-title">Featured Collection</h2>
+          </div>
+          <p class="section-subtitle">
+            Six signature pure-oil compositions, hand-poured into heavy crystal flacons for enduring skin warmth.
+          </p>
+        </div>
+
+        <div class="collection-grid">
+          <!-- Product 1 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMZwdjHYIBNn1yzP9_e8VCOEt7D_9yXyQwbWLfCNAaVJCAo19TAshNUhMGeOg_384xW4jwPQfySFO9HixdmnrG-Tpo2_KcVqv0vuNkT-RKtOzqQsKSY0F_j4x_YLbRPAlxHRWfIT_MakwpZVF_4pPwopukbGWoMcV4cg1BNH68DHhkc8-MyrmRRvkJ4cmRXLMrv46ucp6ELfZ1bn8AaiPeXagIWAoWgbc29wQq-wLQ0QqFD8KFQrPF9EsAWw" alt="Oud Al-Qasr perfume bottle on dark slate" loading="lazy" data-stitch-original-src="ef54c44bb4616a8b===images/product_oud_royale.jpg">
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">Oud Al-Qasr</h3>
+                <span class="product-price">$240</span>
+              </div>
+              <p class="product-notes">Oud • Amber • Rose</p>
+              <button class="btn btn-outline-dark add-to-cart-btn" data-name="Oud Al-Qasr" data-price="240">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5FMW4tpOEsLXqTzXs12JdXhG7jZ9nKH7KEWnMQ42aj6iW-iHIdWOJ0RX0GEaHa0naxdWpAHdtcDcr4dcfd9YF-j1mjfeFFCS6I75gSFC43oJ7iSX7WZKmf4JkvSSja2KifJoMGtgY_3aPA1wC4cxkC1hgxtmVWaRvOl2NHOdlEyFpq7MlUxEEQA2_IVT8-_rm_3THgGwguz4lFW65aQQEAZyL662YjUpxWkJrrUeLSgq0oo3Ki7QadbFK2A0" alt="Rose de Damas crystal flacon on warm ivory stone" loading="lazy" data-stitch-original-src="fb10e1d9df74bd6e===images/product_damask_rose.jpg">
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">Rose de Damas</h3>
+                <span class="product-price">$195</span>
+              </div>
+              <p class="product-notes">Damask Rose • Saffron • Musk</p>
+              <button class="btn btn-outline-dark add-to-cart-btn" data-name="Rose de Damas" data-price="195">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_N4q6Xi4hXtz-b3iF7i_VYeILBXnu4j2dxrYEV23v1YnPeB-IpneuRJOO5Z-QzgW7FF5V55OwVG5nKDS0WJslTZ7WSyIZjFusGAFk6syY2tXTSPLxI81t04npkpAUfw6g2dlRH5bOsXpdz2fSTtlcWozuWgkctcsBC5yDYZUXZpZOHVi5iuW0sB7JngiH8oT7kgNsOHWlPv6ructnlpdLgQcRvH4uv_lKfDR6PJ287opE7K6Qivcehxuedf8V" alt="Safran Noir matte black and gold attar bottle" loading="lazy" data-stitch-original-src="5fc392d2111a716e===images/product_saffron_noir.jpg">
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">Safran Noir</h3>
+                <span class="product-price">$220</span>
+              </div>
+              <p class="product-notes">Saffron • Leather • Labdanum</p>
+              <button class="btn btn-outline-dark add-to-cart-btn" data-name="Safran Noir" data-price="220">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlbYJDYonDRijKeqjENnRl4aywNlAwVBweDuDA6cu01h07NSIXt1YiCy3qz6uAvYiHLfqUyTlJr5iWz3MJV5FmuWih_GcCZNQWkWY7QvhQLPb6SgBB_OKQPHHNEAgRBcQoLqjB4bVJ-IHP2MvqA65EqCIy0X4gAnOGASCIkys8oPL17Py_iBVx_YDzZYPdksLQTuscXLlS6zqvKfmhi5XaGbgXvGR8dLaFAh5BuKjWtoQh-BEWmQQrH4S7aVHD" alt="Ambre Majlis faceted golden glass bottle" loading="lazy" data-stitch-original-src="5cfc312de2f77b60===images/product_amber_majlis.jpg">
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">Ambre Majlis</h3>
+                <span class="product-price">$210</span>
+              </div>
+              <p class="product-notes">Golden Amber • Frankincense • Vanilla</p>
+              <button class="btn btn-outline-dark add-to-cart-btn" data-name="Ambre Majlis" data-price="210">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfoi9rg3T8v8eoxNcvwFGiNUTncixe4gwCRhMNp2bUin2p6WnD2sEbwPutOSowTOEvC1q1cCShpJ1lFA80W_5SiAAiRMP70eCNCgHOzZrR64M_acz0o48D1BIOwAdPh4xQWOrJKwJlSSZSY__XgTTe8L7EtZFQKV_CF4Au7L-CA-q6E9si44XWQHL4SKOFD9heWbCbsI8wrIzeCaGVekh9L9kZiClcIQYsFQXKapqqXx3Y1Eu5cHd_QJVieQ" alt="Musc Blanc frosted ivory glass perfume bottle" loading="lazy" data-stitch-original-src="5bad0cc99018d9dd===images/product_white_musk.jpg">
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">Musc Blanc</h3>
+                <span class="product-price">$185</span>
+              </div>
+              <p class="product-notes">White Musk • Iris • Cedarwood</p>
+              <button class="btn btn-outline-dark add-to-cart-btn" data-name="Musc Blanc" data-price="185">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIo2WRUR8dkuC7Km1EfzI-z0AIp1AAfuo3JY_s5LofQPTUkf2ZfbNMzzT-jDPa_l_PGOrABlSItqlfRsbWVOyyPXDfB8kyfI4Gb86zjGxiq2yEQzqMdz13HfuXBYjWbc_jdQfCScfH54Gla8NhNmATkCcSTLBWIDgHngEP1JKEZQICDhDd2_IdMkoj4tlUofF9FUrFElDy9AXtLtjE_rZaPPn23XnswkqgJ_5BjGjU4Z5LiZfMflt1HQV-rYAb56kllC-0" alt="Santal Sacré smoky amber glass attar bottle" loading="lazy" data-stitch-original-src="816621a63de3e1d3===images/product_sandalwood_sacred.jpg">
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-name">Santal Sacré</h3>
+                <span class="product-price">$230</span>
+              </div>
+              <p class="product-notes">Mysore Sandalwood • Cardamom • Vetiver</p>
+              <button class="btn btn-outline-dark add-to-cart-btn" data-name="Santal Sacré" data-price="230">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Signature Scent Spotlight (Soft Sand) -->
+    <section class="section-sand section-pad" id="signature">
+      <div class="container">
+        <div class="spotlight-grid">
+          <div class="spotlight-image-wrap reveal">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAw4UUTGYo0lHawE_sK50c8ily5nxsvqxJaSrRCcUokvRKRxXm39w1D3EiB3r3ci4hWgMa6S5XR24DgB17ONHabai7wJjGBA_eVEpEQvg8g65_Gi2RhLak4FvF7ieYz_ZUFr_JYwGxhygdQne2rpqrt13kD61nl3mY5-bRjoss7sGo4rgxU3fQWm2dH0tcUCkBenU1XJUgTjyuqsfP43ReOxJ6yaFw2-EG_Ar-8QUW64Daq_KawDhLBbho" alt="Oud Al-Qasr Royal Reserve beside agarwood chips, Damascus rose petals, and saffron threads" loading="lazy" data-stitch-original-src="aaee1c0b4796aa4a===images/signature_scent.jpg">
+          </div>
+
+          <div class="spotlight-copy reveal">
+            <span class="eyebrow">Signature Scent Spotlight</span>
+            <h2 class="section-title">Oud Al-Qasr Reserve</h2>
+            <p class="spotlight-desc">
+              Our house emblem. Matured for eighteen months in glazed earthenware, Oud Al-Qasr balances the quiet smoke of wild Assam agarwood with sun-warmed Damascus rose and crimson Kashmiri saffron.
+            </p>
+
+            <div class="notes-pyramid" aria-label="Fragrance Notes Pyramid">
+              <div class="note-tier">
+                <span class="note-label">Top Notes</span>
+                <span class="note-value">Kashmiri Saffron, Pink Pepper, Bergamot</span>
+              </div>
+              <div class="note-tier">
+                <span class="note-label">Heart Notes</span>
+                <span class="note-value">Damask Rose, Smoked Agarwood, Orris Root</span>
+              </div>
+              <div class="note-tier">
+                <span class="note-label">Base Notes</span>
+                <span class="note-value">Aged Assam Oud, Golden Ambergris, Mysore Sandalwood</span>
+              </div>
+            </div>
+
+            <div>
+              <button class="btn btn-gold add-to-cart-btn" data-name="Oud Al-Qasr Reserve" data-price="240">
+                Add Reserve to Bag — $240
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Our Craft (Dark Charcoal) -->
+    <section class="section-dark section-pad" id="craft">
+      <div class="container">
+        <div class="center-header reveal">
+          <span class="eyebrow">The Atelier</span>
+          <h2 class="section-title">Our Craft</h2>
+          <p class="section-subtitle">
+            Every flacon follows centuries-old hydro-distillation rituals, honoring patience over speed.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card reveal">
+            <div class="craft-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22V12"></path>
+                <path d="M12 12C12 7 7 4 3 4c0 5 3 8 9 8z"></path>
+                <path d="M12 12c0-5 5-8 9-8 0 5-3 8-9 8z"></path>
+              </svg>
+            </div>
+            <span class="craft-step-label">Step I</span>
+            <h3 class="craft-title">Harvest</h3>
+            <p class="craft-desc">
+              Rare resins, wild-grown woods, and dawn-picked blossoms are ethically sourced at peak aromatic potency from heritage growers.
+            </p>
+          </article>
+
+          <article class="craft-card reveal">
+            <div class="craft-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 3h4"></path>
+                <path d="M12 3v4"></path>
+                <path d="M8 7h8l2 9a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4l2-9z"></path>
+                <path d="M7 15h10"></path>
+              </svg>
+            </div>
+            <span class="craft-step-label">Step II</span>
+            <h3 class="craft-title">Distill</h3>
+            <p class="craft-desc">
+              Slow copper-pot steam distillation over low wood fires preserves delicate volatile aromatics without harsh solvents.
+            </p>
+          </article>
+
+          <article class="craft-card reveal">
+            <div class="craft-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2h12"></path>
+                <path d="M6 22h12"></path>
+                <path d="M8 2v4a4 4 0 0 0 4 4 4 4 0 0 0 4-4V2"></path>
+                <path d="M8 22v-4a4 4 0 0 1 4-4 4 4 0 0 1 4 4v4"></path>
+              </svg>
+            </div>
+            <span class="craft-step-label">Step III</span>
+            <h3 class="craft-title">Age</h3>
+            <p class="craft-desc">
+              Rested in dark glass and camel-skin vessels for months, allowing sharp edges to marry into a seamless, velvety trail.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Why Aurelle (Light Ivory) -->
+    <section class="section-ivory section-pad" id="why-aurelle">
+      <div class="container">
+        <div class="center-header reveal">
+          <span class="eyebrow">The Promise</span>
+          <h2 class="section-title">Why Aurelle</h2>
+          <p class="section-subtitle">
+            Uncompromising purity and intimate longevity, designed for discerning collectors worldwide.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c4-4 6-8 6-12a6 6 0 1 0-12 0c0 4 2 8 6 12z"></path>
+                <circle cx="12" cy="10" r="2"></circle>
+              </svg>
+            </div>
+            <h3 class="pillar-title">100% Natural</h3>
+            <p class="pillar-desc">Pure botanical extracts, resins, and woods with zero synthetic fillers or dyes.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Alcohol-Free</h3>
+            <p class="pillar-desc">Concentrated oil formulations gentle on skin, lingering intimately for 12+ hours.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5"></path>
+                <path d="M14 10V4a2 2 0 0 0-4 0v6"></path>
+                <path d="M10 10.5V6a2 2 0 0 0-4 0v8"></path>
+                <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Hand-Poured</h3>
+            <p class="pillar-desc">Each numbered bottle is filled, sealed, and inspected by hand in our studio.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Worldwide Shipping</h3>
+            <p class="pillar-desc">Climate-protected insured courier delivery to over 60 countries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Customer Reviews Carousel (Soft Sand) -->
+    <section class="section-sand section-pad" id="reviews">
+      <div class="container">
+        <div class="center-header reveal">
+          <span class="eyebrow">Collectors &amp; Patrons</span>
+          <h2 class="section-title">Words of Praise</h2>
+        </div>
+
+        <div class="reviews-shell reveal">
+          <article class="review-card" aria-live="polite">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+            </div>
+            <blockquote class="review-quote" id="reviewQuote">
+              “Oud Al-Qasr carries an extraordinary stillness. A single drop at dawn lingers into evening with warmth, depth, and unmistakable heritage.”
+            </blockquote>
+            <div class="review-author" id="reviewAuthor">Amira Al-Mansoor</div>
+            <div class="review-country" id="reviewCountry">Dubai, United Arab Emirates</div>
+          </article>
+
+          <div class="carousel-controls">
+            <button class="carousel-arrow" id="prevReviewBtn" aria-label="Previous review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <div class="carousel-dots" id="carouselDots" role="group" aria-label="Review slides"></div>
+            <button class="carousel-arrow" id="nextReviewBtn" aria-label="Next review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Gift Sets Banner (Dark) -->
+    <section class="gift-banner" id="gift-sets">
+      <div class="gift-banner-bg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAq1_OJ3n8l9RuYLUBSziMmN2cAbT-ti89EhnCqfRxvY4P8oU99G_XpuB468WC0zGAlTdaF3xrI33j_Ep_aWtbdt46I6Ick5zifGYoJvq1MOuKm77CGosa1d688EvCfbN2AtIIuGCF4fG2c3pjAfnBP8EbTx-qHkvFLMuLnNSFHs4VW9stS0G3Ij2VDWZVOQyX7TjrwWGAqTilpTLsfD-ec8_qy7ZezDjqG4mDS_SswTYp8oUj5Lnmh4V4" alt="Aurelle Attar luxury charcoal and ivory silk gift box with three attar bottles" loading="lazy" data-stitch-original-src="8f4582aff76cbeae===images/gift_set_banner.jpg">
+      </div>
+      <div class="gift-banner-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="gift-banner-content reveal">
+          <span class="gift-offer-tag">Limited Offer • Complimentary Monogramming</span>
+          <h2 class="section-title">The Heritage Discovery Coffret</h2>
+          <p class="section-subtitle" style="margin-bottom: 32px;">
+            Three 12ml artisanal attars presented in a hand-lined silk keepsake box. Enjoy complimentary gold-leaf monogramming on all seasonal gift orders.
+          </p>
+          <button class="btn btn-gold add-to-cart-btn" data-name="Heritage Discovery Coffret" data-price="360">
+            Order Gift Coffret — $360
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Newsletter Signup (Light Ivory) -->
+    <section class="section-ivory section-pad" id="newsletter">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <span class="eyebrow">Private Allocations</span>
+          <h2 class="section-title">Join the Inner Circle</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">
+            Join the Inner Circle, get 10% off your first order and early access to numbered seasonal distillations.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer (Dark) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#hero" class="brand-logo">
+            <span class="brand-name">AURELLE ATTAR</span>
+            <span class="brand-sub">Maison de Parfum</span>
+          </a>
+          <p class="footer-tagline">
+            Scent of Heritage, Crafted for Today. Pure botanical attars distilled in small batches.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#collection">Featured Collection</a></li>
+            <li><a href="#signature">Signature Reserve</a></li>
+            <li><a href="#craft">Our Craft</a></li>
+            <li><a href="#why-aurelle">Why Aurelle</a></li>
+            <li><a href="#gift-sets">Gift Sets</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="social-row">
+            <a href="#newsletter" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#newsletter" class="social-link" aria-label="Pinterest">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 20l4-9"></path>
+                <path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7"></path>
+              </svg>
+            </a>
+            <a href="#newsletter" class="social-link" aria-label="X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733-16z"></path>
+                <path d="M4 20l6.768-6.768m2.46-2.46L20 4"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Aurelle Attar. All rights reserved.</p>
+        <div class="payment-icons" aria-label="Accepted payment methods">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">AMEX</span>
+          <span class="payment-badge">APPLE PAY</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer (UI Only) -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title">Your Bag</h2>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close bag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your collection bag is currently empty.</p>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0</span>
+      </div>
+      <button class="btn btn-gold" id="checkoutBtn" style="width: 100%;">
+        Order on WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Permanent Floating WhatsApp Button -->
+  <a class="wa-float" id="waFloat" href="https://wa.me/923312969666?text=Hello%20Aurelle%20Attar%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"></path>
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23z"></path>
+    </svg>
+  </a>
+
+  <!-- Order Form Modal -->
+  <div class="order-overlay" id="orderOverlay">
+    <div class="order-modal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <button type="button" class="order-close-btn" id="orderCloseBtn" aria-label="Close order form">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <h2 class="order-title" id="orderTitle">Complete Your Order</h2>
+      <p class="order-intro">Fill in your details below. Your full order will be sent to us on WhatsApp for confirmation.</p>
+
+      <div class="order-summary" id="orderSummary"></div>
+
+      <form id="orderForm">
+        <div class="order-form-grid">
+          <div class="field">
+            <label for="ofName">Full Name <span class="req">*</span></label>
+            <input type="text" id="ofName" name="name" placeholder="Your full name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="ofPhone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="ofPhone" name="phone" placeholder="+92 300 1234567" autocomplete="tel" pattern="[0-9+\s\-\(\)]{7,20}" title="Enter a valid phone number (digits, +, spaces only)" required>
+          </div>
+          <div class="field field-full">
+            <label for="ofEmail">Email Address <span class="req">*</span></label>
+            <input type="email" id="ofEmail" name="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="ofCountry">Country <span class="req">*</span></label>
+            <input type="text" id="ofCountry" name="country" placeholder="Pakistan" autocomplete="country-name" required>
+          </div>
+          <div class="field">
+            <label for="ofCity">City <span class="req">*</span></label>
+            <input type="text" id="ofCity" name="city" placeholder="Rahim Yar Khan" autocomplete="address-level2" required>
+          </div>
+          <div class="field field-full">
+            <label for="ofAddress">Full Delivery Address <span class="req">*</span></label>
+            <textarea id="ofAddress" name="address" placeholder="House / street / area / landmark" autocomplete="street-address" required></textarea>
+          </div>
+          <div class="field">
+            <label for="ofPostal">Postal Code</label>
+            <input type="text" id="ofPostal" name="postal" placeholder="64200" autocomplete="postal-code">
+          </div>
+          <div class="field">
+            <label for="ofPayment">Payment Method <span class="req">*</span></label>
+            <select id="ofPayment" name="payment" required>
+              <option value="Cash on Delivery">Cash on Delivery</option>
+              <option value="Bank Transfer">Bank Transfer</option>
+              <option value="Easypaisa / JazzCash">Easypaisa / JazzCash</option>
+              <option value="Will discuss on WhatsApp">Will discuss on WhatsApp</option>
+            </select>
+          </div>
+          <div class="field field-full">
+            <label for="ofNotes">Order Notes (optional)</label>
+            <textarea id="ofNotes" name="notes" placeholder="Gift message, monogram initials, preferred delivery time..."></textarea>
+          </div>
+          <div class="field field-full field-check">
+            <input type="checkbox" id="ofGift" name="gift">
+            <label for="ofGift">This is a gift (premium gift wrapping)</label>
+          </div>
+        </div>
+
+        <div class="order-actions">
+          <button type="button" class="btn btn-outline-dark" id="orderCancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-whatsapp">Send Order on WhatsApp</button>
+        </div>
+        <p class="order-note">After you tap send, WhatsApp opens with your order ready. Just press send there to confirm.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script data-stitch-original-src="c37c69e68a00bde0===script.js">/* ==========================================================================
+   AURELLE ATTAR — Vanilla JS Interactions (Navbar, Cart UI, Carousel, Reveal)
+   ========================================================================== */
+
+document.addEventListener('DOMContentLoaded', () => {
+  /* 1. Sticky Transparent-to-Solid Navbar */
+  const navbar = document.getElementById('navbar');
+  const handleNavScroll = () => {
+    if (window.scrollY > 40) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  };
+  window.addEventListener('scroll', handleNavScroll, { passive: true });
+  handleNavScroll();
+
+  /* 2. Mobile Navigation Drawer */
+  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  const mobileDrawer = document.getElementById('mobileNavDrawer');
+  const mobileLinks = mobileDrawer.querySelectorAll('a');
+
+  const toggleMobileMenu = (forceClose = false) => {
+    const isOpen = forceClose ? false : !mobileDrawer.classList.contains('open');
+    mobileDrawer.classList.toggle('open', isOpen);
+    mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+  };
+
+  mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+  mobileLinks.forEach((link) => {
+    link.addEventListener('click', () => toggleMobileMenu(true));
+  });
+
+  /* 3. Cart UI State & Drawer */
+  const cart = [];
+  const cartBtn = document.getElementById('cartBtn');
+  const cartBadge = document.getElementById('cartBadge');
+  const cartOverlay = document.getElementById('cartOverlay');
+  const cartDrawer = document.getElementById('cartDrawer');
+  const cartCloseBtn = document.getElementById('cartCloseBtn');
+  const cartItemsEl = document.getElementById('cartItems');
+  const cartSubtotalEl = document.getElementById('cartSubtotal');
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+
+  const showToast = (message) => {
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toastEl.classList.remove('show');
+    }, 2600);
+  };
+
+  const renderCart = () => {
+    const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+    const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+    cartBadge.textContent = String(totalCount);
+    cartSubtotalEl.textContent = `$${totalPrice.toLocaleString('en-US')}`;
+
+    if (cart.length === 0) {
+      cartItemsEl.innerHTML = '<p class="cart-empty">Your collection bag is currently empty.</p>';
+      return;
+    }
+
+    cartItemsEl.innerHTML = cart
+      .map(
+        (item) => `
+      <div class="cart-item">
+        <div>
+          <div class="cart-item-name">${item.name}</div>
+          <div class="cart-item-meta">${item.qty} &times; $${item.price}</div>
+        </div>
+        <div class="cart-item-meta">$${(item.price * item.qty).toLocaleString('en-US')}</div>
+      </div>`
+      )
+      .join('');
+  };
+
+  const openCart = () => {
+    cartOverlay.classList.add('open');
+    cartDrawer.classList.add('open');
+  };
+
+  const closeCart = () => {
+    cartOverlay.classList.remove('open');
+    cartDrawer.classList.remove('open');
+  };
+
+  cartBtn.addEventListener('click', openCart);
+  cartCloseBtn.addEventListener('click', closeCart);
+  cartOverlay.addEventListener('click', closeCart);
+
+  document.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.name;
+      const price = Number(btn.dataset.price);
+      const existing = cart.find((item) => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price, qty: 1 });
+      }
+      renderCart();
+      cartBadge.classList.remove('bump');
+      void cartBadge.offsetWidth;
+      cartBadge.classList.add('bump');
+      showToast(`${name} added to your bag`);
+    });
+  });
+
+  /* 3b. WhatsApp Order Form (modal) */
+  const WHATSAPP_NUMBER = '923312969666';
+  const checkoutBtn = document.getElementById('checkoutBtn');
+  const orderOverlay = document.getElementById('orderOverlay');
+  const orderForm = document.getElementById('orderForm');
+  const orderSummaryEl = document.getElementById('orderSummary');
+  const orderCloseBtn = document.getElementById('orderCloseBtn');
+  const orderCancelBtn = document.getElementById('orderCancelBtn');
+  let lastFocused = null;
+
+  const escapeHtml = (str) =>
+    String(str).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  const money = (n) => `$${n.toLocaleString('en-US')}`;
+
+  const renderOrderSummary = () => {
+    const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const rows = cart
+      .map(
+        (item) =>
+          `<div class="order-summary-item"><span>${escapeHtml(item.name)} &times; ${item.qty}</span><span>${money(item.price * item.qty)}</span></div>`
+      )
+      .join('');
+    orderSummaryEl.innerHTML = `${rows}<div class="order-summary-total"><span>Total</span><span>${money(total)}</span></div>`;
+  };
+
+  const openOrderModal = () => {
+    lastFocused = document.activeElement;
+    renderOrderSummary();
+    orderOverlay.classList.add('open');
+    document.body.classList.add('modal-open');
+    setTimeout(() => document.getElementById('ofName').focus(), 150);
+  };
+
+  const closeOrderModal = () => {
+    orderOverlay.classList.remove('open');
+    document.body.classList.remove('modal-open');
+    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+  };
+
+  checkoutBtn.addEventListener('click', () => {
+    if (cart.length === 0) {
+      showToast('Your bag is empty. Please add a product first.');
+      return;
+    }
+    closeCart();
+    openOrderModal();
+  });
+
+  orderCloseBtn.addEventListener('click', closeOrderModal);
+  orderCancelBtn.addEventListener('click', closeOrderModal);
+  orderOverlay.addEventListener('click', (e) => {
+    if (e.target === orderOverlay) closeOrderModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (orderOverlay.classList.contains('open')) closeOrderModal();
+      else closeCart();
+    }
+  });
+
+  orderForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (cart.length === 0) {
+      showToast('Your bag is empty. Please add a product first.');
+      return;
+    }
+
+    const f = new FormData(orderForm);
+    const val = (key) => String(f.get(key) || '').trim();
+    const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const lines = cart.map(
+      (item, idx) => `${idx + 1}. ${item.name} - ${item.qty} x $${item.price} = ${money(item.price * item.qty)}`
+    );
+
+    const message =
+      '*NEW ORDER - AURELLE ATTAR*\n\n' +
+      '*Items:*\n' + lines.join('\n') + '\n' +
+      `*Total: ${money(total)}*\n\n` +
+      '*Customer Details:*\n' +
+      `Name: ${val('name')}\n` +
+      `Phone: ${val('phone')}\n` +
+      `Email: ${val('email')}\n` +
+      `Country: ${val('country')}\n` +
+      `City: ${val('city')}\n` +
+      `Postal Code: ${val('postal') || '-'}\n` +
+      `Address: ${val('address')}\n\n` +
+      `Payment Method: ${val('payment')}\n` +
+      `Gift Wrapping: ${f.get('gift') ? 'Yes' : 'No'}\n` +
+      `Notes: ${val('notes') || '-'}`;
+
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    const win = window.open(url, '_blank', 'noopener');
+    if (!win) {
+      window.location.href = url;
+    }
+    closeOrderModal();
+    showToast('Opening WhatsApp with your order...');
+  });
+
+  /* 4. Customer Reviews Carousel */
+  const reviews = [
+    {
+      quote:
+        '“Oud Al-Qasr carries an extraordinary stillness. A single drop at dawn lingers into evening with warmth, depth, and unmistakable heritage.”',
+      author: 'Amira Al-Mansoor',
+      country: 'Dubai, United Arab Emirates',
+    },
+    {
+      quote:
+        '“Finally, an alcohol-free attar house that understands restraint. Rose de Damas feels like crushed petals on warm stone—never overpowering, always unforgettable.”',
+      author: 'Claire Beaumont',
+      country: 'Paris, France',
+    },
+    {
+      quote:
+        '“The craftsmanship in both the flacon and the oil is museum-worthy. Santal Sacré has become my signature for winter evenings in London.”',
+      author: 'Julian Vance',
+      country: 'London, United Kingdom',
+    },
+    {
+      quote:
+        '“Pure, meditative, and deeply grounding. The Discovery Coffret arrived beautifully packaged and introduced me to authentic aged oud.”',
+      author: 'Kenji Takahashi',
+      country: 'Tokyo, Japan',
+    },
+  ];
+
+  let activeReview = 0;
+  const quoteEl = document.getElementById('reviewQuote');
+  const authorEl = document.getElementById('reviewAuthor');
+  const countryEl = document.getElementById('reviewCountry');
+  const dotsEl = document.getElementById('carouselDots');
+  const prevBtn = document.getElementById('prevReviewBtn');
+  const nextBtn = document.getElementById('nextReviewBtn');
+
+  const renderReview = (index) => {
+    activeReview = (index + reviews.length) % reviews.length;
+    const current = reviews[activeReview];
+    quoteEl.textContent = current.quote;
+    authorEl.textContent = current.author;
+    countryEl.textContent = current.country;
+
+    dotsEl.querySelectorAll('.carousel-dot').forEach((dot, idx) => {
+      dot.classList.toggle('active', idx === activeReview);
+      dot.setAttribute('aria-pressed', String(idx === activeReview));
+    });
+  };
+
+  reviews.forEach((_, idx) => {
+    const dot = document.createElement('button');
+    dot.className = `carousel-dot${idx === 0 ? ' active' : ''}`;
+    dot.setAttribute('aria-label', `View review ${idx + 1}`);
+    dot.addEventListener('click', () => renderReview(idx));
+    dotsEl.appendChild(dot);
+  });
+
+  prevBtn.addEventListener('click', () => renderReview(activeReview - 1));
+  nextBtn.addEventListener('click', () => renderReview(activeReview + 1));
+
+  /* 5. Newsletter Form */
+  const newsletterForm = document.getElementById('newsletterForm');
+  const newsletterEmail = document.getElementById('newsletterEmail');
+  const newsletterFeedback = document.getElementById('newsletterFeedback');
+
+  newsletterForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = newsletterEmail.value.trim();
+    if (!email) return;
+    newsletterFeedback.textContent =
+      'Welcome to the Inner Circle. Your 10% privilege code: AURELLE10.';
+    newsletterEmail.value = '';
+  });
+
+  /* 6. Subtle Fade-In on Scroll (progressive enhancement without hiding content) */
+  const revealEls = document.querySelectorAll('.reveal');
+  revealEls.forEach((el) => el.classList.add('visible'));
+});
+</script>
+
+
+</body></html>
